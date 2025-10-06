@@ -19,6 +19,10 @@ namespace BTVN1_Nhom6_NT106.Q12
         {
             InitializeComponent();
         }
+        public Dangnhap()
+        {
+            InitializeComponent();
+        }
         private void BT_Dangnhap_Click(object sender, EventArgs e)
         {
             string username = TB_Username.Text.Trim();
